@@ -1,6 +1,6 @@
-Welcome to the Charlieplexing wiki!
-TEST
+Welcome to the Charlieplexing wiki!  
+TEST  
 
-Charlieplexingはチャーリープレキシングと呼びます
+Charlieplexingはチャーリープレキシングと呼びます  
 
-今、作成途中です
+今、作成途中です  
